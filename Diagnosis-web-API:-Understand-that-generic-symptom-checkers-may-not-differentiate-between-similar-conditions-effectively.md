@@ -1,6 +1,6 @@
 ![DDxHub CDSS diagnosis API](https://smrtx.com/images/DDxHub2025-02-A.jpeg)
 
-A generic symptom checkers often struggle to differentiate between similar conditions effectively. This is a critical limitation in the design of many web-based diagnostic tools. Here's a breakdown of why this happens and how a more robust [Diagnosis web API](https://smrtx.com/ApiDoc_index.html) could address these challenges:
+Generic symptom checkers often struggle to differentiate between similar conditions effectively. This is a critical limitation in the design of many web-based diagnostic tools. Here's a breakdown of why this happens and how a more robust [Diagnosis web API](https://smrtx.com/ApiDoc_index.html) could address these challenges:
 
 ---
 
